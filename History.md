@@ -5,4 +5,4 @@ This project made me (re)learn:
  * C++, SOLID concepts and design patterns
  * GoogleTest framework
 
-Any feedback, contribution is welcome! ;-)
+Any feedback & contributions are welcome! ;-)
