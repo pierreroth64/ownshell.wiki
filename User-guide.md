@@ -14,6 +14,25 @@ One defined, your own shell will look like a filesystem where directories corres
        |       |_ Command4
        |_ Command5
 
+**Calling a command**
+
+    your_shell> module1 submodul1 Command1 arg1 arg2 ...
+    your_shell> module2 Command4 arg1 arg2 ...
+    your_shell> Command5 arg1 arg2 ...
+
+**Getting help for a command**
+
+    your_shell> help module2 Command4
+
+**Getting help for a module**
+
+    your_shell> help module2
+    your_shell> module2
+
+**Getting top help**
+
+    your_shell> help
+
 ### How to create your own shell command
 
 You just have to inherit from `ShellCmd` and overload the `string ShellCmd::run(vector<string> args)` method. A very simple command (ignoring passed args) could be:
