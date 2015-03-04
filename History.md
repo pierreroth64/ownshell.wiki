@@ -4,3 +4,5 @@ This project made me (re)learn:
  * cmake
  * C++, SOLID concepts and design patterns
  * GoogleTest framework
+
+Any feedback, contribution is welcome! ;-)
