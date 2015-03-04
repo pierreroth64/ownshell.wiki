@@ -14,6 +14,27 @@ One defined, your own shell will look like a filesystem where directories corres
        |       |_ Command4
        |_ Command5
 
+### How to create your own shell command
+
+You just have to inherit from `ShellCmd` and overload the `string ShellCmd::run(vector<string> args)` method. A very simple command (ignoring passed args) could be:
+
+    #include "ownshell.h"
+    using namespace std;
+    using namespace ownshell;
+
+    class MyShellSuccessCmd : public ShellCmd {
+        public:
+            MyShellSuccessCmd(ShellEnv* env, string name, string description):  ShellCmd(env, name, description) {};
+            virtual string run(vector<string> args) {
+                 args = args; /* to avoid warnings */
+                return "good ! :-)";
+            };
+    };
+
+    /* Note: you do not need a ShellEnv */
+    MyShellSuccessCmd* success_cmd = new MyShellSuccessCmd((ShellEnv* ) NULL,
+                                                           "success",
+                                                           "success command that returns 'good'");
               
 ### How to build
 
