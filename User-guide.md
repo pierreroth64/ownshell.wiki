@@ -1,6 +1,6 @@
 ###  How to build
 
-The ownShell build is based on cmake. Follow these steps to generate the **libownshell.a** static library.
+The ownShell build is based on [CMake](http://www.cmake.org/). Follow these steps to generate the **libownshell.a** static library.
 
     git clone https://github.com/pierreroth64/ownshell.git
     cd ownshell
@@ -9,7 +9,7 @@ The ownShell build is based on cmake. Follow these steps to generate the **libow
 
 ### How to link with your app
 
-Once you've got the libownshell.a archive, you have to build your app an link with it. Here's a simple CMakeLists.txt file that does the trick (just have to replace <path/to/ownshell> with the full path where your cloned the repo)
+Once you've got the libownshell.a archive, you have to build your app an link with it. Here's a simple **CMakeLists.txt** file that does the trick (just have to replace <path/to/ownshell> with the full path where your cloned the repo)
 
     cmake_minimum_required (VERSION 2.8)
     project(your_project)
