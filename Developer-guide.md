@@ -5,6 +5,6 @@ Your are used to play with github so you know the workflow: submit a pull reques
 * Do **not** forget tests: travis must be happy
 * Please, learn coding style from source
 * Why not rebasing your branch to keep git history clean?
-* Optional: why not adhering to some commit conventions. I like [angular.js ones](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit)
+* Optional: why not adhering to some commit conventions. I tried [angular.js ones](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit) for this project.
 
 Thanks a lot for helping!
