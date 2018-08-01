@@ -2,7 +2,7 @@
 
 ownShell library lets you define your own tree of shell commands. You can create `ShellModules` that are containers for `ShellCmds` and other `ShellModules`
 
-One defined, your own shell will look like a filesystem where directories correspond to `ShellModules` and files to `ShellCmds`:
+Once defined, your own shell will look like a filesystem where directories correspond to `ShellModules` and files to `ShellCmds`:
 
     / root
        |_ + module1
